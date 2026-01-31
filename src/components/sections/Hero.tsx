@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 import Container from '../ui/Container';
 import Button from '../ui/Button';
 import { ArrowRight, Heart, Users, Sparkles } from 'lucide-react';
@@ -43,13 +44,17 @@ export default function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
-              <Button variant="primary" size="lg" className="group">
-                Conheca nosso trabalho
-                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-              </Button>
-              <Button variant="outline" size="lg">
-                Apoie nossa causa
-              </Button>
+              <Link href="#programas">
+                <Button variant="primary" size="lg" className="group">
+                  Conheca nosso trabalho
+                  <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                </Button>
+              </Link>
+              <Link href="/doar">
+                <Button variant="outline" size="lg">
+                  Apoie nossa causa
+                </Button>
+              </Link>
             </div>
 
             {/* Info Cards */}

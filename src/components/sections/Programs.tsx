@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 import Container from '../ui/Container';
 import Button from '../ui/Button';
 import { Heart, Theater, BookOpen, Mic, ArrowRight } from 'lucide-react';
@@ -117,10 +118,12 @@ export default function Programs() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center mt-12"
         >
-          <Button variant="primary" size="lg">
-            Entre em contato
-            <ArrowRight className="ml-2 w-5 h-5" />
-          </Button>
+          <Link href="#contato">
+            <Button variant="primary" size="lg">
+              Entre em contato
+              <ArrowRight className="ml-2 w-5 h-5" />
+            </Button>
+          </Link>
         </motion.div>
       </Container>
     </section>

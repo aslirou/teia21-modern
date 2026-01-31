@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import Link from 'next/link';
 import Container from '../ui/Container';
 import Button from '../ui/Button';
 import { Heart, ArrowRight } from 'lucide-react';
@@ -36,22 +37,26 @@ export default function CTA() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button
-              variant="ghost"
-              size="lg"
-              className="bg-white text-blue-600 hover:bg-blue-50 shadow-lg hover:shadow-xl"
-            >
-              Apoie nossa causa
-              <Heart className="ml-2 w-5 h-5" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="lg"
-              className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-blue-600"
-            >
-              Entre em contato
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
+            <Link href="/doar">
+              <Button
+                variant="ghost"
+                size="lg"
+                className="bg-white text-blue-600 hover:bg-blue-50 shadow-lg hover:shadow-xl"
+              >
+                Apoie nossa causa
+                <Heart className="ml-2 w-5 h-5" />
+              </Button>
+            </Link>
+            <Link href="#contato">
+              <Button
+                variant="ghost"
+                size="lg"
+                className="border-2 border-white text-white bg-transparent hover:bg-white hover:text-blue-600"
+              >
+                Entre em contato
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </Button>
+            </Link>
           </div>
 
           {/* Trust Badges */}
